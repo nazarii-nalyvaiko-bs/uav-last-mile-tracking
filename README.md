@@ -48,14 +48,18 @@ Row 1 (`ByteTrack + KF`) drops all active boxes during frames `t=30..33` while r
 
 1. **8-State Constant-Velocity Kalman Filter (`src/kalman.py`):**
    - State $\mathbf{x} = [c_x, c_y, a, h, \dot{c}_x, \dot{c}_y, \dot{a}, \dot{h}]^T$ with height-proportional process noise $Q(h)$ and measurement noise $R(h)$, Joseph-stabilized covariance updates, and mild velocity damping (`0.96`) for UAV turns.
-   - **Cholesky Mahalanobis Gating:** Factors innovation covariance $S = H P H^T + R = L L^T$ (no explicit matrix inversion) to gate implausible associations via $d_M^2 = \|L^{-1}(\mathbf{z} - H\hat{\mathbf{x}})\|_2^2$.
+   - **Cholesky Mahalanobis Gating:** Factors innovation covariance $S = H P H^T + R = L L^T$ (no explicit matrix inversion) to gate implausible associations via $d_M^2 = \lVert L^{-1}(\mathbf{z} - H\hat{\mathbf{x}}) \rVert_2^2$.
 2. **Two-Stage Hungarian ByteTrack (`src/tracker.py`):**
    - Stage 1 associates high-confidence detections (`>= 0.40`) against active + lost tracks using Mahalanobis-gated IoU cost.
    - Stage 2 recovers active tracks under blur/partial occlusion using low-confidence detections (`0.12 - 0.40`) without spawning clutter.
 3. **From-Scratch Fourier MOSSE Correlation Filter + PSR Lock Gate (`src/fft_tracker.py`):**
    - Runs purely in NumPy/OpenCV (zero `opencv-contrib` dependency): `64x64` search window (`2.2x` target scale), `log(1 + I)` dusk/shadow illumination normalization, 2D Hann cosine window, and frequency-domain ridge regression:
-     $$H^* = \frac{A}{B + \lambda}, \qquad A_t = (1-\eta)A_{t-1} + \eta(G \odot F_t^*), \qquad B_t = (1-\eta)B_{t-1} + \eta(F_t \odot F_t^*)$$
-   - Sub-pixel peak refinement (3-point parabolic fit) + **Peak-to-Sidelobe Ratio** ($\text{PSR} = (r_{\max} - \mu_{\text{sidelobe}}) / \sigma_{\text{sidelobe}}$ outside an `11x11` peak window).
+
+```math
+H^* = \frac{A}{B + \lambda}, \quad A_t = (1-\eta)A_{t-1} + \eta(G \odot F_t^*), \quad B_t = (1-\eta)B_{t-1} + \eta(F_t \odot F_t^*)
+```
+
+   - Sub-pixel peak refinement (3-point parabolic fit) + **Peak-to-Sidelobe Ratio** ($\mathrm{PSR} = (r_{\max} - \mu_{\mathrm{sl}}) / \sigma_{\mathrm{sl}}$ outside an `11x11` peak window).
    - **Why PSR gating beats blind Kalman coasting:** When an established track (`hits >= 4`) misses a neural detection, MOSSE searches around the Kalman prior. Only locks passing `PSR >= 8.5` update the Kalman filter (with higher measurement noise `r_scale = 1.6`). Occluded or exited targets fail the PSR check and fall back to `lost` instead of spawning false-positive trails.
 
 ---
