@@ -1,0 +1,1043 @@
+{
+  "detector_weights": "best.pt",
+  "imgsz": 1024,
+  "scenes": [
+    "uav0000305_00000_v",
+    "uav0000339_00001_v",
+    "uav0000268_05773_v"
+  ],
+  "regimes": {
+    "clean": {
+      "greedy_iou": {
+        "aggregate": {
+          "mota": 0.2443,
+          "idf1": 0.382,
+          "precision": 0.6896,
+          "recall": 0.5862,
+          "idsw": 1473,
+          "frag": 561,
+          "tp": 11061,
+          "fp": 4978,
+          "fn": 7808,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": null,
+          "reacq_rate": null,
+          "reacq_opportunities": 0,
+          "recall_at_far_05": 0.3548,
+          "recall_at_far_10": 0.4245,
+          "mean_track_ms": 0.129,
+          "p95_track_ms": 0.176,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": 0.0646,
+            "idf1": 0.5307,
+            "precision": 0.5632,
+            "recall": 0.8212,
+            "idsw": 764,
+            "frag": 165,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.4729,
+            "recall_at_far_10": 0.5672,
+            "mean_track_ms": 0.211
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.3698,
+            "idf1": 0.3177,
+            "precision": 0.8682,
+            "recall": 0.5137,
+            "idsw": 678,
+            "frag": 379,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.3056,
+            "recall_at_far_10": 0.3748,
+            "mean_track_ms": 0.116
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1797,
+            "idf1": 0.2504,
+            "precision": 0.8346,
+            "recall": 0.2417,
+            "idsw": 31,
+            "frag": 17,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2417,
+            "recall_at_far_10": 0.2417,
+            "mean_track_ms": 0.061
+          }
+        }
+      },
+      "bytetrack_kf": {
+        "aggregate": {
+          "mota": 0.2269,
+          "idf1": 0.4611,
+          "precision": 0.6446,
+          "recall": 0.6122,
+          "idsw": 900,
+          "frag": 336,
+          "tp": 11551,
+          "fp": 6369,
+          "fn": 7318,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": null,
+          "reacq_rate": null,
+          "reacq_opportunities": 0,
+          "recall_at_far_05": 0.2659,
+          "recall_at_far_10": 0.4025,
+          "mean_track_ms": 9.702,
+          "p95_track_ms": 22.661,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": -0.0166,
+            "idf1": 0.55,
+            "precision": 0.5258,
+            "recall": 0.8271,
+            "idsw": 624,
+            "frag": 144,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2103,
+            "recall_at_far_10": 0.5176,
+            "mean_track_ms": 20.616
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.3848,
+            "idf1": 0.4259,
+            "precision": 0.7917,
+            "recall": 0.557,
+            "idsw": 264,
+            "frag": 185,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.305,
+            "recall_at_far_10": 0.3646,
+            "mean_track_ms": 7.853
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1961,
+            "idf1": 0.367,
+            "precision": 0.8508,
+            "recall": 0.2444,
+            "idsw": 12,
+            "frag": 7,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2444,
+            "recall_at_far_10": 0.2444,
+            "mean_track_ms": 0.638
+          }
+        }
+      },
+      "bytetrack_coast": {
+        "aggregate": {
+          "mota": 0.1815,
+          "idf1": 0.4526,
+          "precision": 0.6149,
+          "recall": 0.6127,
+          "idsw": 898,
+          "frag": 335,
+          "tp": 11561,
+          "fp": 7239,
+          "fn": 7308,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": null,
+          "reacq_rate": null,
+          "reacq_opportunities": 0,
+          "recall_at_far_05": 0.2568,
+          "recall_at_far_10": 0.3922,
+          "mean_track_ms": 12.442,
+          "p95_track_ms": 45.681,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": -0.0992,
+            "idf1": 0.534,
+            "precision": 0.4996,
+            "recall": 0.8274,
+            "idsw": 626,
+            "frag": 144,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2248,
+            "recall_at_far_10": 0.5242,
+            "mean_track_ms": 31.226
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.356,
+            "idf1": 0.4215,
+            "precision": 0.7598,
+            "recall": 0.5578,
+            "idsw": 262,
+            "frag": 184,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2795,
+            "recall_at_far_10": 0.3417,
+            "mean_track_ms": 5.63
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.181,
+            "idf1": 0.3611,
+            "precision": 0.806,
+            "recall": 0.2444,
+            "idsw": 10,
+            "frag": 7,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2435,
+            "recall_at_far_10": 0.2444,
+            "mean_track_ms": 0.469
+          }
+        }
+      },
+      "hybrid_last_mile": {
+        "aggregate": {
+          "mota": 0.2112,
+          "idf1": 0.4639,
+          "precision": 0.6343,
+          "recall": 0.6147,
+          "idsw": 926,
+          "frag": 338,
+          "tp": 11598,
+          "fp": 6687,
+          "fn": 7271,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": null,
+          "reacq_rate": null,
+          "reacq_opportunities": 0,
+          "recall_at_far_05": 0.2363,
+          "recall_at_far_10": 0.3889,
+          "mean_track_ms": 9.631,
+          "p95_track_ms": 21.75,
+          "fft_lock_boxes": 273
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": -0.0286,
+            "idf1": 0.5482,
+            "precision": 0.5221,
+            "recall": 0.8284,
+            "idsw": 631,
+            "frag": 141,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2144,
+            "recall_at_far_10": 0.5201,
+            "mean_track_ms": 17.055
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.3665,
+            "idf1": 0.4327,
+            "precision": 0.771,
+            "recall": 0.5608,
+            "idsw": 286,
+            "frag": 190,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2483,
+            "recall_at_far_10": 0.3382,
+            "mean_track_ms": 11.08
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1819,
+            "idf1": 0.3647,
+            "precision": 0.8072,
+            "recall": 0.2444,
+            "idsw": 9,
+            "frag": 7,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2435,
+            "recall_at_far_10": 0.2444,
+            "mean_track_ms": 0.759
+          }
+        }
+      }
+    },
+    "motion_blur": {
+      "greedy_iou": {
+        "aggregate": {
+          "mota": 0.2367,
+          "idf1": 0.3117,
+          "precision": 0.7086,
+          "recall": 0.543,
+          "idsw": 1565,
+          "frag": 718,
+          "tp": 10245,
+          "fp": 4213,
+          "fn": 8624,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": null,
+          "reacq_rate": null,
+          "reacq_opportunities": 0,
+          "recall_at_far_05": 0.3269,
+          "recall_at_far_10": 0.3946,
+          "mean_track_ms": 0.106,
+          "p95_track_ms": 0.139,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": 0.1255,
+            "idf1": 0.473,
+            "precision": 0.5951,
+            "recall": 0.7859,
+            "idsw": 803,
+            "frag": 221,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.4142,
+            "recall_at_far_10": 0.5206,
+            "mean_track_ms": 0.184
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.3191,
+            "idf1": 0.2257,
+            "precision": 0.874,
+            "recall": 0.4566,
+            "idsw": 737,
+            "frag": 477,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.292,
+            "recall_at_far_10": 0.3493,
+            "mean_track_ms": 0.087
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1746,
+            "idf1": 0.2446,
+            "precision": 0.8168,
+            "recall": 0.2399,
+            "idsw": 25,
+            "frag": 20,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2367,
+            "recall_at_far_10": 0.2399,
+            "mean_track_ms": 0.047
+          }
+        }
+      },
+      "bytetrack_kf": {
+        "aggregate": {
+          "mota": 0.2625,
+          "idf1": 0.4523,
+          "precision": 0.6819,
+          "recall": 0.5832,
+          "idsw": 919,
+          "frag": 427,
+          "tp": 11005,
+          "fp": 5133,
+          "fn": 7864,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": null,
+          "reacq_rate": null,
+          "reacq_opportunities": 0,
+          "recall_at_far_05": 0.2357,
+          "recall_at_far_10": 0.3729,
+          "mean_track_ms": 8.996,
+          "p95_track_ms": 25.104,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": 0.087,
+            "idf1": 0.5533,
+            "precision": 0.5651,
+            "recall": 0.8097,
+            "idsw": 636,
+            "frag": 176,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.1842,
+            "recall_at_far_10": 0.466,
+            "mean_track_ms": 17.773
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.3878,
+            "idf1": 0.4158,
+            "precision": 0.8371,
+            "recall": 0.5142,
+            "idsw": 271,
+            "frag": 238,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2665,
+            "recall_at_far_10": 0.3421,
+            "mean_track_ms": 8.625
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.186,
+            "idf1": 0.3285,
+            "precision": 0.8172,
+            "recall": 0.2467,
+            "idsw": 12,
+            "frag": 13,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2412,
+            "recall_at_far_10": 0.2467,
+            "mean_track_ms": 0.592
+          }
+        }
+      },
+      "bytetrack_coast": {
+        "aggregate": {
+          "mota": 0.2097,
+          "idf1": 0.4457,
+          "precision": 0.6378,
+          "recall": 0.5973,
+          "idsw": 912,
+          "frag": 395,
+          "tp": 11271,
+          "fp": 6402,
+          "fn": 7598,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": null,
+          "reacq_rate": null,
+          "reacq_opportunities": 0,
+          "recall_at_far_05": 0.2353,
+          "recall_at_far_10": 0.3594,
+          "mean_track_ms": 9.424,
+          "p95_track_ms": 21.029,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": -0.0391,
+            "idf1": 0.5307,
+            "precision": 0.5192,
+            "recall": 0.8176,
+            "idsw": 637,
+            "frag": 168,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.21,
+            "recall_at_far_10": 0.4838,
+            "mean_track_ms": 17.043
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.3726,
+            "idf1": 0.4188,
+            "precision": 0.7968,
+            "recall": 0.5352,
+            "idsw": 269,
+            "frag": 214,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2512,
+            "recall_at_far_10": 0.3061,
+            "mean_track_ms": 10.604
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.171,
+            "idf1": 0.3241,
+            "precision": 0.7718,
+            "recall": 0.2467,
+            "idsw": 6,
+            "frag": 13,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2339,
+            "recall_at_far_10": 0.2467,
+            "mean_track_ms": 0.626
+          }
+        }
+      },
+      "hybrid_last_mile": {
+        "aggregate": {
+          "mota": 0.2416,
+          "idf1": 0.4619,
+          "precision": 0.6604,
+          "recall": 0.5982,
+          "idsw": 926,
+          "frag": 394,
+          "tp": 11287,
+          "fp": 5803,
+          "fn": 7582,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": null,
+          "reacq_rate": null,
+          "reacq_opportunities": 0,
+          "recall_at_far_05": 0.2304,
+          "recall_at_far_10": 0.3555,
+          "mean_track_ms": 28.408,
+          "p95_track_ms": 77.029,
+          "fft_lock_boxes": 760
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": 0.031,
+            "idf1": 0.5495,
+            "precision": 0.5436,
+            "recall": 0.8193,
+            "idsw": 642,
+            "frag": 167,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2009,
+            "recall_at_far_10": 0.479,
+            "mean_track_ms": 26.107
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.3863,
+            "idf1": 0.4295,
+            "precision": 0.8142,
+            "recall": 0.5357,
+            "idsw": 280,
+            "frag": 214,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2479,
+            "recall_at_far_10": 0.3019,
+            "mean_track_ms": 18.931
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1765,
+            "idf1": 0.3592,
+            "precision": 0.7829,
+            "recall": 0.2467,
+            "idsw": 4,
+            "frag": 13,
+            "blackout_recall": null,
+            "reacq_rate": null,
+            "recall_at_far_05": 0.2339,
+            "recall_at_far_10": 0.2467,
+            "mean_track_ms": 40.184
+          }
+        }
+      }
+    },
+    "detector_blackout": {
+      "greedy_iou": {
+        "aggregate": {
+          "mota": 0.1515,
+          "idf1": 0.0839,
+          "precision": 0.6873,
+          "recall": 0.4318,
+          "idsw": 1582,
+          "frag": 965,
+          "tp": 8147,
+          "fp": 3706,
+          "fn": 10722,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": 0.0,
+          "reacq_rate": 0.0,
+          "reacq_opportunities": 582,
+          "recall_at_far_05": 0.2929,
+          "recall_at_far_10": 0.3282,
+          "mean_track_ms": 0.084,
+          "p95_track_ms": 0.152,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": 0.0045,
+            "idf1": 0.097,
+            "precision": 0.5591,
+            "recall": 0.6046,
+            "idsw": 788,
+            "frag": 392,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.0,
+            "recall_at_far_05": 0.3818,
+            "recall_at_far_10": 0.4121,
+            "mean_track_ms": 0.157
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.2497,
+            "idf1": 0.0863,
+            "precision": 0.8706,
+            "recall": 0.3789,
+            "idsw": 750,
+            "frag": 534,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.0,
+            "recall_at_far_05": 0.2626,
+            "recall_at_far_10": 0.3085,
+            "mean_track_ms": 0.068
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1195,
+            "idf1": 0.0346,
+            "precision": 0.8283,
+            "recall": 0.176,
+            "idsw": 44,
+            "frag": 39,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.0,
+            "recall_at_far_05": 0.176,
+            "recall_at_far_10": 0.176,
+            "mean_track_ms": 0.028
+          }
+        }
+      },
+      "bytetrack_kf": {
+        "aggregate": {
+          "mota": 0.182,
+          "idf1": 0.3598,
+          "precision": 0.6697,
+          "recall": 0.4387,
+          "idsw": 761,
+          "frag": 802,
+          "tp": 8278,
+          "fp": 4082,
+          "fn": 10591,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": 0.0,
+          "reacq_rate": 0.7054,
+          "reacq_opportunities": 611,
+          "recall_at_far_05": 0.2686,
+          "recall_at_far_10": 0.3133,
+          "mean_track_ms": 7.743,
+          "p95_track_ms": 25.149,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": 0.0202,
+            "idf1": 0.4843,
+            "precision": 0.5414,
+            "recall": 0.6043,
+            "idsw": 462,
+            "frag": 372,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.8145,
+            "recall_at_far_05": 0.3492,
+            "recall_at_far_10": 0.3932,
+            "mean_track_ms": 15.201
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.2897,
+            "idf1": 0.298,
+            "precision": 0.8418,
+            "recall": 0.3915,
+            "idsw": 290,
+            "frag": 396,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.5961,
+            "recall_at_far_05": 0.238,
+            "recall_at_far_10": 0.2927,
+            "mean_track_ms": 7.693
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1487,
+            "idf1": 0.2868,
+            "precision": 0.8781,
+            "recall": 0.1774,
+            "idsw": 9,
+            "frag": 34,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.8276,
+            "recall_at_far_05": 0.1774,
+            "recall_at_far_10": 0.1774,
+            "mean_track_ms": 0.334
+          }
+        }
+      },
+      "bytetrack_coast": {
+        "aggregate": {
+          "mota": 0.1999,
+          "idf1": 0.4166,
+          "precision": 0.6378,
+          "recall": 0.5569,
+          "idsw": 770,
+          "frag": 435,
+          "tp": 10509,
+          "fp": 5967,
+          "fn": 8360,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": 0.4164,
+          "reacq_rate": 0.7054,
+          "reacq_opportunities": 611,
+          "recall_at_far_05": 0.2727,
+          "recall_at_far_10": 0.3221,
+          "mean_track_ms": 5.843,
+          "p95_track_ms": 14.274,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": -0.0055,
+            "idf1": 0.5485,
+            "precision": 0.5228,
+            "recall": 0.7756,
+            "idsw": 467,
+            "frag": 165,
+            "blackout_recall": 0.6521,
+            "reacq_rate": 0.8109,
+            "recall_at_far_05": 0.3289,
+            "recall_at_far_10": 0.3915,
+            "mean_track_ms": 11.78
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.3281,
+            "idf1": 0.3465,
+            "precision": 0.7877,
+            "recall": 0.4889,
+            "idsw": 298,
+            "frag": 261,
+            "blackout_recall": 0.3664,
+            "reacq_rate": 0.5993,
+            "recall_at_far_05": 0.2449,
+            "recall_at_far_10": 0.2966,
+            "mean_track_ms": 5.311
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.197,
+            "idf1": 0.3609,
+            "precision": 0.8576,
+            "recall": 0.2389,
+            "idsw": 5,
+            "frag": 9,
+            "blackout_recall": 0.2308,
+            "reacq_rate": 0.8276,
+            "recall_at_far_05": 0.2389,
+            "recall_at_far_10": 0.2389,
+            "mean_track_ms": 0.437
+          }
+        }
+      },
+      "hybrid_last_mile": {
+        "aggregate": {
+          "mota": 0.2512,
+          "idf1": 0.4696,
+          "precision": 0.6695,
+          "recall": 0.5718,
+          "idsw": 725,
+          "frag": 343,
+          "tp": 10789,
+          "fp": 5325,
+          "fn": 8080,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": 0.4403,
+          "reacq_rate": 0.816,
+          "reacq_opportunities": 614,
+          "recall_at_far_05": 0.2734,
+          "recall_at_far_10": 0.3399,
+          "mean_track_ms": 18.973,
+          "p95_track_ms": 34.687,
+          "fft_lock_boxes": 3596
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": 0.0466,
+            "idf1": 0.5655,
+            "precision": 0.5416,
+            "recall": 0.7773,
+            "idsw": 465,
+            "frag": 153,
+            "blackout_recall": 0.6563,
+            "reacq_rate": 0.8327,
+            "recall_at_far_05": 0.325,
+            "recall_at_far_10": 0.3927,
+            "mean_track_ms": 45.954
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.3918,
+            "idf1": 0.4357,
+            "precision": 0.8385,
+            "recall": 0.5158,
+            "idsw": 253,
+            "frag": 180,
+            "blackout_recall": 0.4509,
+            "reacq_rate": 0.7903,
+            "recall_at_far_05": 0.2494,
+            "recall_at_far_10": 0.3294,
+            "mean_track_ms": 10.074
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1874,
+            "idf1": 0.3491,
+            "precision": 0.8404,
+            "recall": 0.2353,
+            "idsw": 7,
+            "frag": 10,
+            "blackout_recall": 0.2137,
+            "reacq_rate": 0.931,
+            "recall_at_far_05": 0.2353,
+            "recall_at_far_10": 0.2353,
+            "mean_track_ms": 0.893
+          }
+        }
+      }
+    },
+    "combined_stress": {
+      "greedy_iou": {
+        "aggregate": {
+          "mota": 0.1528,
+          "idf1": 0.0831,
+          "precision": 0.6961,
+          "recall": 0.4161,
+          "idsw": 1540,
+          "frag": 943,
+          "tp": 7852,
+          "fp": 3428,
+          "fn": 11017,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": 0.0,
+          "reacq_rate": 0.0,
+          "reacq_opportunities": 451,
+          "recall_at_far_05": 0.2786,
+          "recall_at_far_10": 0.3205,
+          "mean_track_ms": 0.088,
+          "p95_track_ms": 0.16,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": 0.0325,
+            "idf1": 0.0976,
+            "precision": 0.5744,
+            "recall": 0.5935,
+            "idsw": 775,
+            "frag": 392,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.0,
+            "recall_at_far_05": 0.3646,
+            "recall_at_far_10": 0.4195,
+            "mean_track_ms": 0.153
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.2355,
+            "idf1": 0.0845,
+            "precision": 0.8738,
+            "recall": 0.3567,
+            "idsw": 717,
+            "frag": 509,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.0,
+            "recall_at_far_05": 0.2467,
+            "recall_at_far_10": 0.2894,
+            "mean_track_ms": 0.083
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1158,
+            "idf1": 0.0344,
+            "precision": 0.8159,
+            "recall": 0.1778,
+            "idsw": 48,
+            "frag": 42,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.0,
+            "recall_at_far_05": 0.1778,
+            "recall_at_far_10": 0.1778,
+            "mean_track_ms": 0.028
+          }
+        }
+      },
+      "bytetrack_kf": {
+        "aggregate": {
+          "mota": 0.1849,
+          "idf1": 0.3568,
+          "precision": 0.6779,
+          "recall": 0.4277,
+          "idsw": 747,
+          "frag": 805,
+          "tp": 8070,
+          "fp": 3835,
+          "fn": 10799,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": 0.0,
+          "reacq_rate": 0.6236,
+          "reacq_opportunities": 534,
+          "recall_at_far_05": 0.2672,
+          "recall_at_far_10": 0.3193,
+          "mean_track_ms": 7.526,
+          "p95_track_ms": 21.027,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": 0.0473,
+            "idf1": 0.4826,
+            "precision": 0.5548,
+            "recall": 0.5969,
+            "idsw": 452,
+            "frag": 378,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.7462,
+            "recall_at_far_05": 0.3322,
+            "recall_at_far_10": 0.4079,
+            "mean_track_ms": 15.412
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.2788,
+            "idf1": 0.2997,
+            "precision": 0.8449,
+            "recall": 0.3756,
+            "idsw": 287,
+            "frag": 393,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.4549,
+            "recall_at_far_05": 0.2456,
+            "recall_at_far_10": 0.2941,
+            "mean_track_ms": 6.752
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1455,
+            "idf1": 0.2581,
+            "precision": 0.8578,
+            "recall": 0.1788,
+            "idsw": 8,
+            "frag": 34,
+            "blackout_recall": 0.0,
+            "reacq_rate": 0.9333,
+            "recall_at_far_05": 0.1788,
+            "recall_at_far_10": 0.1788,
+            "mean_track_ms": 0.416
+          }
+        }
+      },
+      "bytetrack_coast": {
+        "aggregate": {
+          "mota": 0.2132,
+          "idf1": 0.4129,
+          "precision": 0.6548,
+          "recall": 0.5362,
+          "idsw": 761,
+          "frag": 506,
+          "tp": 10117,
+          "fp": 5333,
+          "fn": 8752,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": 0.3841,
+          "reacq_rate": 0.5959,
+          "reacq_opportunities": 589,
+          "recall_at_far_05": 0.2603,
+          "recall_at_far_10": 0.3083,
+          "mean_track_ms": 6.077,
+          "p95_track_ms": 19.574,
+          "fft_lock_boxes": 0
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": 0.0579,
+            "idf1": 0.5526,
+            "precision": 0.5463,
+            "recall": 0.7614,
+            "idsw": 455,
+            "frag": 188,
+            "blackout_recall": 0.6181,
+            "reacq_rate": 0.75,
+            "recall_at_far_05": 0.3114,
+            "recall_at_far_10": 0.3763,
+            "mean_track_ms": 11.797
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.3143,
+            "idf1": 0.3445,
+            "precision": 0.7996,
+            "recall": 0.4586,
+            "idsw": 302,
+            "frag": 311,
+            "blackout_recall": 0.2915,
+            "reacq_rate": 0.4192,
+            "recall_at_far_05": 0.2322,
+            "recall_at_far_10": 0.2799,
+            "mean_track_ms": 6.108
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1915,
+            "idf1": 0.3271,
+            "precision": 0.8292,
+            "recall": 0.2435,
+            "idsw": 4,
+            "frag": 7,
+            "blackout_recall": 0.2427,
+            "reacq_rate": 0.9333,
+            "recall_at_far_05": 0.2435,
+            "recall_at_far_10": 0.2435,
+            "mean_track_ms": 0.327
+          }
+        }
+      },
+      "hybrid_last_mile": {
+        "aggregate": {
+          "mota": 0.2593,
+          "idf1": 0.4557,
+          "precision": 0.6876,
+          "recall": 0.5459,
+          "idsw": 728,
+          "frag": 432,
+          "tp": 10300,
+          "fp": 4679,
+          "fn": 8569,
+          "num_gt": 18869,
+          "num_frames": 624,
+          "blackout_recall": 0.4016,
+          "reacq_rate": 0.6785,
+          "reacq_opportunities": 591,
+          "recall_at_far_05": 0.2568,
+          "recall_at_far_10": 0.333,
+          "mean_track_ms": 14.306,
+          "p95_track_ms": 32.178,
+          "fft_lock_boxes": 2986
+        },
+        "per_scene": {
+          "uav0000305_00000_v": {
+            "mota": 0.1167,
+            "idf1": 0.5614,
+            "precision": 0.5703,
+            "recall": 0.7633,
+            "idsw": 456,
+            "frag": 177,
+            "blackout_recall": 0.6169,
+            "reacq_rate": 0.791,
+            "recall_at_far_05": 0.3036,
+            "recall_at_far_10": 0.4132,
+            "mean_track_ms": 29.528
+          },
+          "uav0000339_00001_v": {
+            "mota": 0.3617,
+            "idf1": 0.4177,
+            "precision": 0.8434,
+            "recall": 0.4755,
+            "idsw": 263,
+            "frag": 248,
+            "blackout_recall": 0.352,
+            "reacq_rate": 0.5461,
+            "recall_at_far_05": 0.2309,
+            "recall_at_far_10": 0.3025,
+            "mean_track_ms": 12.672
+          },
+          "uav0000268_05773_v": {
+            "mota": 0.1947,
+            "idf1": 0.3264,
+            "precision": 0.8482,
+            "recall": 0.2421,
+            "idsw": 9,
+            "frag": 7,
+            "blackout_recall": 0.2359,
+            "reacq_rate": 0.9667,
+            "recall_at_far_05": 0.2421,
+            "recall_at_far_10": 0.2421,
+            "mean_track_ms": 0.719
+          }
+        }
+      }
+    }
+  }
+}

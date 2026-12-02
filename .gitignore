@@ -1,0 +1,8 @@
+data/
+runs/det_cache/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.pt
+*.onnx
